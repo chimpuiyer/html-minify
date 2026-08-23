@@ -1,0 +1,10 @@
+{
+  "name": "html-minify",
+  "version": "1.0.0",
+  "description": "Safe-ish HTML minifier: strips comments and inter-tag whitespace, preserves pre/textarea/script",
+  "type": "module",
+  "bin": { "html-minify": "./minify.mjs" },
+  "engines": { "node": ">=18" },
+  "keywords": ["html", "minify", "cli"],
+  "license": "MIT"
+}
